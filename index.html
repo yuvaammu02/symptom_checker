@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI Symptom Checker</title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(120deg,#38bdf8,#a7f3d0,#fde68a);
+  background-size:400% 400%;
+  animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+header{
+  text-align:center;
+  padding:40px 20px;
+  color:#0f172a;
+}
+
+header h1{
+  font-size:42px;
+  margin-bottom:10px;
+}
+
+header p{
+  font-size:18px;
+  font-style:italic;
+  opacity:0.9;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+}
+
+.card{
+  background:rgba(255,255,255,0.88);
+  backdrop-filter:blur(10px);
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.15);
+  margin-bottom:40px;
+  animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+h2{
+  text-align:center;
+  color:#0f766e;
+  margin-bottom:20px;
+}
+
+/* Registration */
+label{
+  font-weight:600;
+  display:block;
+  margin-top:12px;
+}
+
+input,select{
+  width:100%;
+  padding:12px;
+  margin-top:6px;
+  border-radius:10px;
+  border:1px solid #94a3b8;
+}
+
+button{
+  width:100%;
+  margin-top:25px;
+  padding:14px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(90deg,#2563eb,#38bdf8);
+  color:white;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(37,99,235,0.5);
+}
+
+/* Doctors */
+.doctors{
+  display:flex;
+  gap:25px;
+  justify-content:space-between;
+  margin-top:25px;
+}
+
+.doctor{
+  flex:1;
+  text-align:center;
+  background:#f8fafc;
+  padding:20px;
+  border-radius:18px;
+  transition:transform 0.3s;
+}
+
+.doctor:hover{
+  transform:translateY(-8px);
+}
+
+.doctor img{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid #38bdf8;
+  margin-bottom:12px;
+}
+
+/* Search tags */
+.tags{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  justify-content:center;
+  margin-top:20px;
+}
+
+.tag{
+  background:#e0f2fe;
+  padding:8px 14px;
+  border-radius:20px;
+  font-size:14px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.tag:hover{
+  background:#38bdf8;
+  color:white;
+}
+
+footer{
+  text-align:center;
+  padding:25px;
+  font-size:14px;
+  opacity:0.8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>AI Symptom Checker</h1>
+  <p>“Smart technology empowering better healthcare decisions”</p>
+</header>
+
+<div class="container">
+
+<!-- Registration -->
+<div class="card">
+  <h2>Patient Registration</h2>
+
+  <label>Full Name</label>
+  <input type="text" placeholder="Enter your name">
+
+  <label>Age</label>
+  <input type="number" placeholder="Enter age">
+
+  <label>Gender</label>
+  <select>
+    <option>Select</option>
+    <option>Male</option>
+    <option>Female</option>
+    <option>Other</option>
+  </select>
+
+  <label>Email</label>
+  <input type="email" placeholder="example@mail.com">
+
+  <button onclick="location.href='symptoms.html'">
+    Proceed to Symptom Analysis
+  </button>
+</div>
+
+<!-- Doctors -->
+<div class="card">
+  <h2>Explore Our Doctors</h2>
+
+  <div class="doctors">
+    <div class="doctor">
+      <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e">
+      <h3>Dr. Ananya Rao</h3>
+      <p>General Physician</p>
+    </div>
+
+    <div class="doctor">
+      <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d">
+      <h3>Dr. Rajesh Kumar</h3>
+      <p>Internal Medicine</p>
+    </div>
+
+    <div class="doctor">
+      <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464">
+      <h3>Dr. Sarah Williams</h3>
+      <p>AI Health Consultant</p>
+    </div>
+  </div>
+
+  <p style="text-align:center;margin-top:20px;font-style:italic;">
+    “Where doctors and artificial intelligence work together for you”
+  </p>
+</div>
+
+<!-- Patient Searches -->
+<div class="card">
+  <h2>Popular Patient Searches</h2>
+
+  <div class="tags">
+    <div class="tag">Fever for 3 days</div>
+    <div class="tag">Cold & Cough</div>
+    <div class="tag">Headache</div>
+    <div class="tag">Stomach Pain</div>
+    <div class="tag">Body Weakness</div>
+    <div class="tag">Allergy Symptoms</div>
+  </div>
+</div>
+
+</div>
+
+<footer>
+  ⚕️ AI-powered healthcare support • Educational purpose only
+</footer>
+
+</body>
+</html>
